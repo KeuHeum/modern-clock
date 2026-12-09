@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Count the Time</title>
+  <meta charset="utf-8">
+  <link rel="shortcut icon" href="favicon.png">
+
+  <!-- Meta tag -->
+  <meta name="title" content="Count the Time">
+  <meta name="description" content="Modern Clock">
+  <meta name="author" content="KeuHeum">
+  <meta name="keywords" content="clock">
+  <!-- <meta property="og:image" content="https://example.com"> -->
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Bpmf+Huninn&amp;display=swap" rel="stylesheet">
+
+  <!-- CSS & JS -->
+  <script type="module" src="index.js" defer></script>
+  <script type="module" src="effects/snow.js"></script>
+  <script type="module" src="effects/confetti.js"></script>
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+  <!-- Clock -->
+  <div id="center-container">
+    <div class="animation" style="--i: 3;" id="motd"></div>
+    <div class="animation" style="--i: 1;" id="clock-card">
+      <div style="font-size: 3rem;" id="date"></div>
+      <div style="font-size: 9rem;" id="time"></div>
+    </div>
+  </div>
+
+  <!-- Confetti -->
+  <canvas id="confetti"></canvas>
+  <canvas id="snow"></canvas>
+</body>
+</html>
