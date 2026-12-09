@@ -17,14 +17,14 @@ Preview
   <a href="https://keuheum.github.io/modern-clock">
     <img src="preview/screenshot_snow.png" alt="Snow effect preview">
   </a>
-  <figcaption>Snow effect preview</figcaption>
+  <figcaption>&lt;Snow effect preview&gt;</figcaption>
 </div>
-
+<br>
 <div align="center">
   <a href="https://keuheum.github.io/modern-clock">
     <img src="preview/screenshot_confetti.png" alt="Confetti effect preview">
   </a>
-  <figcaption>Confetti effect preview</figcaption>
+  <figcaption>&lt;Confetti effect preview&gt;</figcaption>
 </div>
 
 Changes
